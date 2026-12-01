@@ -32,10 +32,61 @@
       ]
     },
     {
-      "type": "paragraph",
+      "type": "grid",
+      "layout": [
+        2,
+        4
+      ],
       "children": [
         {
-          "text": ""
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "url": "https://raw.githubusercontent.com/XiaohuiLiu8407/tibetan-women-sonic-knowledge/refs/heads/main/IMG_4909.HEIC",
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "scale": 97,
+              "align": "justify"
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "align": "justify"
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "One summer afternoon, I finished lunch at Bayang’s home in Nangqian County, Yushu Tibetan Autonomous Prefecture, Qinghai Province, China. This area is part of Sanjiangyuan (the source region of the Yangtze, Yellow, and Lancang [Mekong] rivers). She said that now we had eaten enough, it was time for her daily “walk.” I thought we would simply walk around nearby, but to my surprise, she led me deep into the mountains on the other side of her house. As we climbed from 4,700 to 5,100 meters above sea level, I was gasping for breath, while Bayang walked with light steps, paying attention to which plants she had seen that day, which wild animals she encountered, how many of each there were, and what the afternoon weather was like. She told me that all of this was to be written into her environmental diary. Bayang was twenty-four at the time, and she had been keeping such diaries for nearly eight years."
+                }
+              ],
+              "align": "justify"
+            }
+          ],
+          "left": 4,
+          "right": 4,
+          "top": 4
         }
       ]
     },
@@ -43,7 +94,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "One summer afternoon, I finished lunch at Bayang’s home in Nangqian County, Yushu Tibetan Autonomous Prefecture, Qinghai Province, China. This area is part of Sanjiangyuan (the source region of the Yangtze, Yellow, and Lancang [Mekong] rivers). She said that now we had eaten enough, it was time for her daily “walk.” I thought we would simply walk around nearby, but to my surprise, she led me deep into the mountains on the other side of her house. As we climbed from 4,700 to 5,100 meters above sea level, I was gasping for breath, while Bayang walked with light steps, paying attention to which plants she had seen that day, which wild animals she encountered, how many of each there were, and what the afternoon weather was like. She told me that all of this was to be written into her environmental diary. Bayang was twenty-four at the time, and she had been keeping such diaries for nearly eight years."
+          "text": ""
         }
       ]
     },
@@ -743,7 +794,7 @@
   "created_at": "2026-10-23T02:30:05.737Z",
   "created_by": "XiaohuiLiu8407",
   "title": "From Listening to Being Heard: Sonic Knowledge and Everyday Resistance among Tibetan Women",
-  "updated_at": "2026-12-01T16:44:01.772Z",
+  "updated_at": "2026-12-01T18:43:42.340Z",
   "updated_by": "XiaohuiLiu8407",
   "autogenerate": {
     "enabled": false,
