@@ -50,7 +50,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Photographed in the Sanjiangyuan region of Yushu, Qinghai Province, China",
+                  "text": "Photographed in the Sanjiangyuan region of Yushu, Qinghai Province, China, photographed by Xiaohui Liu",
                   "textSize": "small"
                 }
               ],
@@ -320,8 +320,12 @@
                   "textSize": "small"
                 },
                 {
-                  "text": "Who Has Seen the Sound?",
+                  "text": "Who Has Seen the Sound?, ",
                   "italic": true,
+                  "textSize": "small"
+                },
+                {
+                  "text": "photographed by Xiaohui Liu",
                   "textSize": "small"
                 }
               ],
@@ -370,12 +374,22 @@
                   "textSize": "small"
                 },
                 {
-                  "text": "Who Has Seen the Sound?",
+                  "text": "Who Has Seen the Sound?,",
                   "italic": true,
                   "textSize": "small"
                 }
               ],
               "align": "center"
+            },
+            {
+              "type": "paragraph",
+              "align": "center",
+              "children": [
+                {
+                  "text": "photographed by Xiaohui Liu",
+                  "textSize": "small"
+                }
+              ]
             },
             {
               "type": "paragraph",
@@ -473,7 +487,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Tibetan women harvesting caterpillar fungus on the grassland",
+                  "text": "Tibetan women harvesting caterpillar fungus on the grassland, photographed by Xiaohui Liu",
                   "textSize": "small"
                 }
               ],
@@ -534,7 +548,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "An elderly Tibetan person who turns a prayer wheel and recites prayers every day",
+                  "text": "An elderly Tibetan person who turns a prayer wheel and recites prayers every day, photographed by Xiaohui Liu",
                   "textSize": "small"
                 }
               ],
@@ -629,11 +643,21 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Bayang keeping an environmental diary on the grassland",
+                  "text": "Bayang keeping an environmental diary on the grassland,",
                   "textSize": "small"
                 }
               ],
               "align": "center"
+            },
+            {
+              "type": "paragraph",
+              "align": "center",
+              "children": [
+                {
+                  "text": "photographed by Xiaohui Liu",
+                  "textSize": "small"
+                }
+              ]
             }
           ]
         },
@@ -762,7 +786,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Bayang making felt by hand",
+                  "text": "Bayang making felt by hand, photographed by Wallpaper",
                   "textSize": "small"
                 }
               ],
@@ -943,6 +967,37 @@
       "children": [
         {
           "text": " "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "uuid": "12203f85-a78e-4fea-8f3f-01f5bd5b3b61",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -1185,7 +1240,7 @@
   "created_at": "2026-10-23T02:30:05.737Z",
   "created_by": "XiaohuiLiu8407",
   "title": "From Listening to Being Heard: Sonic Knowledge and Everyday Resistance among Tibetan Women",
-  "updated_at": "2026-12-01T20:58:01.687Z",
+  "updated_at": "2026-12-01T21:01:22.729Z",
   "updated_by": "XiaohuiLiu8407",
   "autogenerate": {
     "enabled": false,
