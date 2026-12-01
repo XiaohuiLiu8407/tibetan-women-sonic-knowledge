@@ -42,7 +42,7 @@
                   "text": ""
                 }
               ],
-              "scale": 97,
+              "scale": 100,
               "align": "justify",
               "caption": "Photographed in the Sanjiangyuan region of Yushu, Qinghai Province, China."
             },
@@ -50,10 +50,11 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": ""
+                  "text": "Photographed in the Sanjiangyuan region of Yushu, Qinghai Province, China",
+                  "textSize": "small"
                 }
               ],
-              "align": "justify"
+              "align": "center"
             }
           ]
         },
@@ -64,7 +65,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "One summer afternoon, I finished lunch at Bayang’s home in Nangqian County, Yushu Tibetan Autonomous Prefecture, Qinghai Province, China. This area is part of Sanjiangyuan (the source region of the Yangtze, Yellow, and Lancang [Mekong] rivers). She said that now we had eaten enough, it was time for her daily “walk.” I thought we would simply walk around nearby, but to my surprise, she led me deep into the mountains on the other side of her house. As we climbed from 4,700 to 5,100 meters above sea level, I was gasping for breath, while Bayang walked with light steps, paying attention to which plants she had seen that day, which wild animals she encountered, how many of each there were, and what the afternoon weather was like. She told me that all of this was to be written into her environmental diary. Bayang was twenty-four at the time, and she had been keeping such diaries for nearly eight years."
+                  "text": "One summer afternoon, I finished lunch at Bayang’s home in Nangqian County, Yushu Tibetan Autonomous Prefecture, Qinghai Province, China. This area is part of Sanjiangyuan (the source region of the Yangtze, Yellow, and Lancang [Mekong] rivers). She said that now we had eaten enough, it was time for her daily “walk.” I thought we would simply walk around nearby, but to my surprise, she led me deep into the mountains on the other side of her house. As we climbed from 4,700 to 5,100 meters above sea level, I was gasping for breath, while Bayang walked with light steps, paying attention to which plants she had seen that day, which wild animals she encountered, how many of each there were, and what the afternoon weather was like. She told me that all of this was to be written into her environmental diary. Bayang was twenty-four at the time, and she had been keeping such diaries for nearly eight years. Bayang pointed to one of her diary entries. That month, brown bears had entered villagers’ homes several times, and she pointed out each affected household to me. During the same month, she had frequently heard calves and other animals making anxious calls outdoors. "
                 }
               ],
               "align": "justify"
@@ -80,7 +81,15 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Bayang pointed to one of her diary entries. That month, brown bears had entered villagers’ homes several times, and she pointed out each affected household to me. During the same month, she had frequently heard calves and other animals making anxious calls outdoors. In her experience, such calls sometimes indicate that wild animals may be nearby. I asked whether she also wrote down the sounds she heard. She said she did, but rarely described the sounds themselves. More often, she wrote down what she could tell from them. For example, when she heard a deer call for the first time in three months, she recorded her judgment that temperatures might soon drop and snow might fall. Environmental diaries allow judgments made while walking and herding to be preserved, compared, and discussed with others. Through these diaries, Bayang has found a way to bring the listening experiences she has accumulated through pastoral labor into local conservation work."
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In her experience, such calls sometimes indicate that wild animals may be nearby. I asked whether she also wrote down the sounds she heard. She said she did, but rarely described the sounds themselves. More often, she wrote down what she could tell from them. For example, when she heard a deer call for the first time in three months, she recorded her judgment that temperatures might soon drop and snow might fall. Environmental diaries allow judgments made while walking and herding to be preserved, compared, and discussed with others. Through these diaries, Bayang has found a way to bring the listening experiences she has accumulated through pastoral labor into local conservation work."
         }
       ]
     },
@@ -97,6 +106,41 @@
       "children": [
         {
           "text": "This reminds me of Loveless’s discussion of feminist soundwalking. She emphasizes that walking and listening allow participants to experience their interdependence with the environment, and that subsequent exchanges and collaboration can turn this experience into possibilities for understanding problems and taking action (Loveless 2019, 191–193). Bayang’s daily walks allowed me to see a similar process."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://github.com/XiaohuiLiu8407/tibetan-women-sonic-knowledge/blob/main/IMG_8669.jpg?raw=true",
+      "caption": "Bayang, photographed by Wallpaper.",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "scale": 45
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -764,7 +808,7 @@
   "created_at": "2026-10-23T02:30:05.737Z",
   "created_by": "XiaohuiLiu8407",
   "title": "From Listening to Being Heard: Sonic Knowledge and Everyday Resistance among Tibetan Women",
-  "updated_at": "2026-12-01T18:48:19.743Z",
+  "updated_at": "2026-12-01T18:55:19.506Z",
   "updated_by": "XiaohuiLiu8407",
   "autogenerate": {
     "enabled": false,
