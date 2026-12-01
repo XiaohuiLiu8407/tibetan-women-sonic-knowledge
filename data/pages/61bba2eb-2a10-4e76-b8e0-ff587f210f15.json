@@ -9,21 +9,6 @@
       ]
     },
     {
-      "uuid": "12203f85-a78e-4fea-8f3f-01f5bd5b3b61",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "type": "event",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
       "type": "heading-two",
       "children": [
         {
@@ -58,7 +43,8 @@
                 }
               ],
               "scale": 97,
-              "align": "justify"
+              "align": "justify",
+              "caption": "Photographed in the Sanjiangyuan region of Yushu, Qinghai Province, China."
             },
             {
               "type": "paragraph",
@@ -87,22 +73,6 @@
           "left": 4,
           "right": 4,
           "top": 4
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
         }
       ]
     },
@@ -794,7 +764,7 @@
   "created_at": "2026-10-23T02:30:05.737Z",
   "created_by": "XiaohuiLiu8407",
   "title": "From Listening to Being Heard: Sonic Knowledge and Everyday Resistance among Tibetan Women",
-  "updated_at": "2026-12-01T18:43:42.340Z",
+  "updated_at": "2026-12-01T18:48:19.743Z",
   "updated_by": "XiaohuiLiu8407",
   "autogenerate": {
     "enabled": false,
