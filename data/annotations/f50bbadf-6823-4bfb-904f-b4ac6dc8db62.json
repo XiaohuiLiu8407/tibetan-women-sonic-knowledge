@@ -300,7 +300,16 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Sound and Listening",
+          "tag": "Everyday Sounds"
+        },
+        {
+          "category": "Pastoral Life and Environment",
+          "tag": "Wind"
+        }
+      ],
       "uuid": "9fe7dd9c-c9b0-4320-a5bc-047e7039239f"
     }
   ],
