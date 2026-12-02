@@ -199,10 +199,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Everyday Sounds; Bird Calls; Camp Life; Listening Practices"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Bird Calls; Multispecies Relations; Recording Methods"
         },
         {
@@ -232,7 +228,7 @@
       ]
     },
     "created_at": "2026-10-23T02:30:05.702Z",
-    "updated_at": "2026-12-02T04:18:01.538Z",
+    "updated_at": "2026-12-02T04:18:17.321Z",
     "generate_pages_site": true
   },
   "annotations": {},
