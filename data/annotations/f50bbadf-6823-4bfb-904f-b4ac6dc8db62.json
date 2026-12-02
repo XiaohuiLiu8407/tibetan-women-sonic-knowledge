@@ -204,7 +204,16 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Sound and Listening",
+          "tag": "Radio Broadcast"
+        },
+        {
+          "category": "Sound and Listening",
+          "tag": "Everyday Sounds"
+        }
+      ],
       "uuid": "408bace3-1d9a-40c1-8fc7-232434ccc2f3"
     },
     {
