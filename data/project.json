@@ -199,10 +199,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Road Traffic; Everyday Sounds; Multispecies Relations"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Recorded Music; Sound Processing; Place"
         },
         {
@@ -248,7 +244,7 @@
       ]
     },
     "created_at": "2026-10-23T02:30:05.702Z",
-    "updated_at": "2026-12-02T04:07:37.195Z",
+    "updated_at": "2026-12-02T04:17:11.062Z",
     "generate_pages_site": true
   },
   "annotations": {},
