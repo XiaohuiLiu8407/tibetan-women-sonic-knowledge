@@ -150,7 +150,16 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Sound and Listening",
+          "tag": "Everyday Sounds"
+        },
+        {
+          "category": "Multispecies Relations",
+          "tag": "Bird Calls"
+        }
+      ],
       "uuid": "55eadda2-7a47-417c-a464-411734af4412"
     },
     {
