@@ -92,7 +92,20 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Pastoral Life and Environment",
+          "tag": "Wind"
+        },
+        {
+          "category": "Multispecies Relations",
+          "tag": "Human Yak Relations"
+        },
+        {
+          "category": "Sound and Listening",
+          "tag": "Everyday Sounds"
+        }
+      ],
       "uuid": "92ef2499-0ca0-43fd-9a6b-7373a8ae054f"
     },
     {
