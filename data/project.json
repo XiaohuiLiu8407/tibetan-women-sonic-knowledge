@@ -199,10 +199,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Yak Caravan; Multispecies Relations; Field Recording"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Everyday Sounds; Bird Calls; Camp Life; Listening Practices"
         },
         {
@@ -236,7 +232,7 @@
       ]
     },
     "created_at": "2026-10-23T02:30:05.702Z",
-    "updated_at": "2026-12-02T04:17:45.295Z",
+    "updated_at": "2026-12-02T04:18:01.538Z",
     "generate_pages_site": true
   },
   "annotations": {},
