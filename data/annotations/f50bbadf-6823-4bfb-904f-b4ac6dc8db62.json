@@ -175,7 +175,20 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Sound and Listening",
+          "tag": "Field Recording"
+        },
+        {
+          "category": "Multispecies Relations",
+          "tag": "Bird Calls"
+        },
+        {
+          "category": "Multispecies Relations",
+          "tag": "Multispecies Relations"
+        }
+      ],
       "uuid": "092a36cb-588e-45f3-8518-7cfed44ab81b"
     },
     {
