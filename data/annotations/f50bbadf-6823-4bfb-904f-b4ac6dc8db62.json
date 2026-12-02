@@ -67,7 +67,16 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Sound and Listening",
+          "tag": "Recorded Music"
+        },
+        {
+          "category": "Pastoral Life and Environment",
+          "tag": "Place"
+        }
+      ],
       "uuid": "275d670c-f741-428f-adc4-1f73717f9efa"
     },
     {
