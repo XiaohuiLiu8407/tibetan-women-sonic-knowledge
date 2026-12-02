@@ -198,17 +198,13 @@
           "tag": "Healthcare Access"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Wind; Environmental Sounds; Sound Processing"
-        },
-        {
           "category": "Sound and Listening",
           "tag": "Field Recording"
         }
       ]
     },
     "created_at": "2026-10-23T02:30:05.702Z",
-    "updated_at": "2026-12-02T04:19:45.470Z",
+    "updated_at": "2026-12-02T04:20:02.684Z",
     "generate_pages_site": true
   },
   "annotations": {},
