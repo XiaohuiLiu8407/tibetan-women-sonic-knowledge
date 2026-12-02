@@ -1002,19 +1002,27 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "For further listening, sound artist Geir Jenssen’s "
+        },
+        {
+          "text": "Cho Oyu 8201 m—Field Recordings from Tibet",
+          "italic": true
+        },
+        {
+          "text": " offers another perspective on the region’s environments and everyday life. Recorded during his ascent of Cho Oyu, the album brings together wind, birdsong, yak bells, camp activities, and radio broadcasts, heard from the position of a traveler passing through."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": ""
         }
       ]
     },
     {
-      "uuid": "94c88ef5-f189-4301-8ffd-ea8d7cb35b65",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "type": "event",
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -1287,7 +1295,7 @@
   "created_at": "2026-10-23T02:30:05.737Z",
   "created_by": "XiaohuiLiu8407",
   "title": "From Listening to Being Heard: Sonic Knowledge and Everyday Resistance among Tibetan Women",
-  "updated_at": "2026-12-01T22:53:54.129Z",
+  "updated_at": "2026-12-02T02:59:48.394Z",
   "updated_by": "XiaohuiLiu8407",
   "autogenerate": {
     "enabled": false,
