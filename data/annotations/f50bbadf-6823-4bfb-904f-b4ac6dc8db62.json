@@ -229,7 +229,16 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Sound and Listening",
+          "tag": "Radio Broadcast"
+        },
+        {
+          "category": "Sound and Listening",
+          "tag": "Recorded Music"
+        }
+      ],
       "uuid": "e1f45f62-6d04-48d1-b36d-5c2168065078"
     },
     {
