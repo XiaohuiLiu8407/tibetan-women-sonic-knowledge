@@ -1030,6 +1030,29 @@
       ]
     },
     {
+      "uuid": "94c88ef5-f189-4301-8ffd-ea8d7cb35b65",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
@@ -1295,7 +1318,7 @@
   "created_at": "2026-10-23T02:30:05.737Z",
   "created_by": "XiaohuiLiu8407",
   "title": "From Listening to Being Heard: Sonic Knowledge and Everyday Resistance among Tibetan Women",
-  "updated_at": "2026-12-02T02:59:48.394Z",
+  "updated_at": "2026-12-02T04:40:51.480Z",
   "updated_by": "XiaohuiLiu8407",
   "autogenerate": {
     "enabled": false,
