@@ -1,5 +1,258 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 266,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zhangmu — Crossing a Lan\ndslide Area. Recorded while Jenssen walked through a landslide area after crossing from Nepal into Tibet near Zhang"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Walking; Environmental Sounds; Field Recording"
+        }
+      ],
+      "uuid": "533e8871-f14f-42a0-a134-68ada76f9445"
+    },
+    {
+      "start_time": 266,
+      "end_time": 590,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tingri — The Last Truck. Recorded along the road near Tingri, where passing trucks and their horns shared the acoustic environment with livestock and horse drawn carts."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Road Traffic; Everyday Sounds; Multispecies Relations"
+        }
+      ],
+      "uuid": "12d8052d-b6f4-45a3-97ad-47341d56c440"
+    },
+    {
+      "start_time": 591,
+      "end_time": 766,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Jobo Rabzang. Named after a mountain in the Cho Oyu region, this piece uses sampled and processed material from a cassette of Tibetan music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Recorded Music; Sound Processing; Place"
+        }
+      ],
+      "uuid": "275d670c-f741-428f-adc4-1f73717f9efa"
+    },
+    {
+      "start_time": 766,
+      "end_time": 1035,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Chinese Basecamp — Near a Stone Shelter. Wind, yak bells, and surrounding environmental sounds form the material for this recording, made in cold and windy conditions near a stone shelter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Wind; Yak Bells; Environmental Sounds"
+        }
+      ],
+      "uuid": "92ef2499-0ca0-43fd-9a6b-7373a8ae054f"
+    },
+    {
+      "start_time": 1035,
+      "end_time": 1332,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Palung — A Yak Caravan Is Coming. Recorded in open terrain on a cold, still morning, this piece captures the arrival of a yak caravan."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Yak Caravan; Multispecies Relations; Field Recording"
+        }
+      ],
+      "uuid": "d8cadce8-a278-4357-a1f1-07d258627b0a"
+    },
+    {
+      "start_time": 1332,
+      "end_time": 1847,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cho Oyu Basecamp — Morning. Jenssen placed the microphone outside his tent and listened through headphones from inside. The recording captures the morning camp environment, with Sherpas preparing breakfast and birds gathering in search of food."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Everyday Sounds; Bird Calls; Camp Life; Listening Practices"
+        }
+      ],
+      "uuid": "55eadda2-7a47-417c-a464-411734af4412"
+    },
+    {
+      "start_time": 1847,
+      "end_time": 2157,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Nangpa La — Birds Feeding on Biscuits. Following a Sherpa’s suggestion, Jenssen placed biscuits and rice on a rock, positioned the microphone about five centimetres away, and left it recording. This track is an unprocessed extract of birds feeding."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Bird Calls; Multispecies Relations; Recording Methods"
+        }
+      ],
+      "uuid": "092a36cb-588e-45f3-8518-7cfed44ab81b"
+    },
+    {
+      "start_time": 2157,
+      "end_time": 2316,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Camp 1 — Himalayan Nightflight. An unprocessed shortwave recording of pilots communicating above the Himalayas at around one in the morning. One of the pilots mentions Bombay or Mumbai."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Radio Communication; Aviation; Night Sounds"
+        }
+      ],
+      "uuid": "408bace3-1d9a-40c1-8fc7-232434ccc2f3"
+    },
+    {
+      "start_time": 2316,
+      "end_time": 2412,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Camp 1.5 — Mountain Upon Mountain. A shortwave recording of “Blåne etter blåne,” the theme tune of Radio Norway International, composed by Eivind Groven. Hearing this familiar melody on the mountain evoked nostalgia for Jenssen."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Radio Broadcast; Recorded Music; Memory"
+        }
+      ],
+      "uuid": "e1f45f62-6d04-48d1-b36d-5c2168065078"
+    },
+    {
+      "start_time": 2412,
+      "end_time": 2618,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Camp 2 — World Music on the Radio. Recorded as Jenssen tuned his shortwave receiver while alone in his tent. The extract features music from South and Central Asia, bringing distant broadcasts into the nighttime camp environment."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Radio Broadcast; Recorded Music; Camp Life"
+        }
+      ],
+      "uuid": "85acede6-b38b-4821-9151-ed9eed6ee37c"
+    },
+    {
+      "start_time": 2618,
+      "end_time": 2755,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Camp 3 — Neighbours on Oxygen. Recorded from Jenssen’s tent as strong winds and hail struck the camp. Nearby climbers using oxygen masks could be heard from inside his tent."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Wind; Hail; Breathing; Camp Life"
+        }
+      ],
+      "uuid": "ef90bece-6ad1-4dbe-afcc-27c457aafe3e"
+    },
+    {
+      "start_time": 2755,
+      "end_time": 2884,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Summit — Only Slight Breeze on the Summit at 8201m. Recorded at the summit of Cho Oyu in conditions described as bright and still, with only a slight breeze. The recording was lightly processed."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Wind; Environmental Sounds; Sound Processing"
+        }
+      ],
+      "uuid": "9fe7dd9c-c9b0-4320-a5bc-047e7039239f"
+    }
+  ],
   "set": "Default",
   "event_id": "94c88ef5-f189-4301-8ffd-ea8d7cb35b65",
   "source_id": "9e3586c4-4ed5-4cb6-8ef1-344f54627a0c"
