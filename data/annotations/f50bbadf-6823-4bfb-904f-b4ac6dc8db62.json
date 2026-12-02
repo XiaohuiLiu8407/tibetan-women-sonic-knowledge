@@ -279,7 +279,12 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Pastoral Life and Environment",
+          "tag": "Wind"
+        }
+      ],
       "uuid": "ef90bece-6ad1-4dbe-afcc-27c457aafe3e"
     },
     {
