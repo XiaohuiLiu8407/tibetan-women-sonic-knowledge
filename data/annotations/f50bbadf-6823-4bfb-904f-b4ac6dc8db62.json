@@ -121,7 +121,20 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Multispecies Relations",
+          "tag": "Multispecies Relations"
+        },
+        {
+          "category": "Multispecies Relations",
+          "tag": "Human Yak Relations"
+        },
+        {
+          "category": "Sound and Listening",
+          "tag": "Field Recording"
+        }
+      ],
       "uuid": "d8cadce8-a278-4357-a1f1-07d258627b0a"
     },
     {
